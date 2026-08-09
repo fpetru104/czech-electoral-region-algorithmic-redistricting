@@ -1,0 +1,15 @@
+"sim_id","nazev_kraje","m1_SPD​","m1_SPOLU​","m1_Piráti+STAN​","m1_ANO​","m2_SPD​","m2_SPOLU​","m2_Piráti+STAN​","m2_ANO​","celkem_reg_SPD​","celkem_reg_SPOLU​","celkem_reg_Piráti+STAN​","celkem_reg_ANO​"
+1,"Praha",1,11,6,5,0,0,0,0,1,11,6,5
+1,"Středočeský",2,9,6,8,0,1,0,0,2,10,6,8
+1,"Jihočeský",1,5,2,5,0,0,0,0,1,5,2,5
+1,"Plzeňský",1,4,2,4,0,0,0,0,1,4,2,4
+1,"Karlovarský",1,1,1,2,0,0,0,0,1,1,1,2
+1,"Ústecký",2,3,2,7,0,0,0,0,2,3,2,7
+1,"Liberecký",1,2,2,3,0,0,0,0,1,2,2,3
+1,"Královéhradecký",1,4,2,4,0,0,0,0,1,4,2,4
+1,"Pardubický",1,4,2,3,0,0,0,0,1,4,2,3
+1,"Vysočina",1,4,1,4,0,0,0,0,1,4,1,4
+1,"Jihomoravský",2,9,4,8,0,0,0,0,2,9,4,8
+1,"Olomoucký",1,4,2,5,0,0,0,0,1,4,2,5
+1,"Zlínský",2,4,2,4,0,0,0,0,2,4,2,4
+1,"Moravskoslezský",3,6,3,10,0,0,0,0,3,6,3,10
